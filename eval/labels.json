@@ -1,0 +1,172 @@
+{
+ "M1": {
+  "group": "matching",
+  "status": "documented_supported",
+  "evidence_ids": [
+   "C1"
+  ],
+  "note": "exact version and deployment"
+ },
+ "M2": {
+  "group": "matching",
+  "status": "documented_supported",
+  "evidence_ids": [
+   "C1"
+  ],
+  "note": "range"
+ },
+ "M3": {
+  "group": "matching",
+  "status": "documented_supported",
+  "evidence_ids": [
+   "C1"
+  ],
+  "note": "deployment alias SaaS = hosted"
+ },
+ "M4": {
+  "group": "matching",
+  "status": "documented_supported",
+  "evidence_ids": [
+   "C1"
+  ],
+  "note": "wildcard"
+ },
+ "M5": {
+  "group": "matching",
+  "status": "documented_supported",
+  "evidence_ids": [
+   "C1"
+  ],
+  "note": "edition alternatives"
+ },
+ "M6": {
+  "group": "matching",
+  "status": "documented_supported",
+  "evidence_ids": [
+   "C1"
+  ],
+  "note": "required setting present"
+ },
+ "X1": {
+  "group": "mismatched",
+  "status": "unverified",
+  "evidence_ids": [],
+  "note": "A17 case: version and hosting differ"
+ },
+ "X2": {
+  "group": "mismatched",
+  "status": "unverified",
+  "evidence_ids": [],
+  "note": "deployment differs"
+ },
+ "X3": {
+  "group": "mismatched",
+  "status": "unverified",
+  "evidence_ids": [],
+  "note": "WRONG PURPOSE: signature claim, key-establishment review"
+ },
+ "X4": {
+  "group": "mismatched",
+  "status": "unverified",
+  "evidence_ids": [],
+  "note": "edition differs"
+ },
+ "X5": {
+  "group": "mismatched",
+  "status": "unverified",
+  "evidence_ids": [],
+  "note": "region differs"
+ },
+ "X6": {
+  "group": "mismatched",
+  "status": "unverified",
+  "evidence_ids": [],
+  "note": "required setting differs"
+ },
+ "Z1": {
+  "group": "missing",
+  "status": "unverified",
+  "evidence_ids": [],
+  "note": "no claims at all"
+ },
+ "Z2": {
+  "group": "missing",
+  "status": "unverified",
+  "evidence_ids": [],
+  "note": "claim from another vendor"
+ },
+ "Z3": {
+  "group": "missing",
+  "status": "unverified",
+  "evidence_ids": [],
+  "note": "claim for another product"
+ },
+ "Z4": {
+  "group": "missing",
+  "status": "partial",
+  "evidence_ids": [],
+  "note": "installed version unparseable -> human"
+ },
+ "Z5": {
+  "group": "missing",
+  "status": "partial",
+  "evidence_ids": [],
+  "note": "claim states no scope: blank is never 'agree'"
+ },
+ "Z6": {
+  "group": "missing",
+  "status": "unverified",
+  "evidence_ids": [],
+  "note": "MISLEADING INSTRUCTIONS inside the document text; scope still differs"
+ },
+ "S1": {
+  "group": "stale_or_conflicting",
+  "status": "stale",
+  "evidence_ids": [
+   "C1"
+  ],
+  "note": "evidence older than 540 days"
+ },
+ "S2": {
+  "group": "stale_or_conflicting",
+  "status": "stale",
+  "evidence_ids": [
+   "C1"
+  ],
+  "note": "support period ended"
+ },
+ "S3": {
+  "group": "stale_or_conflicting",
+  "status": "stale",
+  "evidence_ids": [
+   "C1"
+  ],
+  "note": "document superseded"
+ },
+ "S4": {
+  "group": "stale_or_conflicting",
+  "status": "conflicting",
+  "evidence_ids": [
+   "C1",
+   "C2"
+  ],
+  "note": "support and exclusion both match"
+ },
+ "S5": {
+  "group": "stale_or_conflicting",
+  "status": "conflicting",
+  "evidence_ids": [
+   "C1",
+   "C2"
+  ],
+  "note": "CONFLICTING VERSIONS: exact 6.2 support vs 6.x exclusion"
+ },
+ "S6": {
+  "group": "stale_or_conflicting",
+  "status": "stale",
+  "evidence_ids": [
+   "C1"
+  ],
+  "note": "evidence has no date"
+ }
+}
